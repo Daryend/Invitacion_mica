@@ -1,0 +1,25 @@
+INVITACIÓN · REVELACIÓN DE GÉNERO
+=================================
+
+Abrir: index.html (diseñada para celular).
+
+1) MÚSICA
+   Coloca tu canción en la carpeta  musica/  con el nombre  cancion.mp3
+   (si usas otro nombre, cambia el src de la etiqueta <audio id="musica"> en index.html).
+   La música empieza al tocar el sobre y se puede pausar / reproducir con el
+   reproductor o con el botón flotante. Las flechas adelantan/retroceden 10 s.
+
+2) UBICACIÓN
+   Abre js/main.js y llena UNA de estas dos líneas al inicio del archivo:
+     const UBICACION_URL = "https://maps.app.goo.gl/....";
+     const COORDENADAS   = "-0.180653, -78.467834";
+   El botón "Ver ubicación" abrirá Google Maps.
+
+3) FECHA DE LA CUENTA REGRESIVA
+   En js/main.js:  const FECHA_EVENTO = "2027-01-23T16:00:00-05:00";
+
+4) FOTO (polaroid)
+   Guarda la foto como img/foto.jpg y en index.html reemplaza el bloque
+   <div class="polaroid__vacio">...</div> por  <img src="img/foto.jpg" alt="Nuestra foto">
+
+Para publicarla: sube la carpeta completa (GitHub Pages, Netlify, etc.).

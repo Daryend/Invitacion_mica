@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ee">
+  <title>Revelación de Género · Marco & Dayana</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Playfair+Display:ital,wght@1,700;1,800&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bloqueado">
+
+  <!-- =========================================================
+       MÚSICA
+       Coloca tu archivo en la carpeta /musica con el nombre
+       "cancion.mp3" (o cambia la ruta del src aquí abajo).
+       ========================================================= -->
+  <audio id="musica" src="musica/cancion.mp3" preload="auto" loop></audio>
+
+
+  <!-- =========================================================
+       PÁGINA 1 · PORTADA (SOBRE)
+       ========================================================= -->
+  <section id="portada" class="portada">
+    <div class="portada__contenido">
+
+      <button class="sobre" id="sobre" aria-label="Abrir la invitación">
+        <img class="sobre__papel" src="img/sobre.png" alt="">
+        <img class="sobre__globos" src="img/globos.png" alt="">
+        <span class="sobre__sello">
+          <img class="sello__img" src="img/sello.png" alt="">
+          <img class="sello__toque" src="img/toque.png" alt="">
+          <span class="sello__onda"></span>
+        </span>
+      </button>
+
+      <p class="portada__texto">Dale click al sobre para ver la invitación</p>
+
+      <img class="portada__vaquitas" src="img/vaquitas.png" alt="Vaquitas">
+    </div>
+
+    <img class="portada__destellos" src="img/destellos.png" alt="">
+  </section>
+
+
+  <!-- =========================================================
+       PÁGINA 2 · INVITACIÓN
+       ========================================================= -->
+  <main id="invitacion" class="invitacion" aria-hidden="true">
+
+    <!-- Encabezado: cielo, granero con banderines y vaquitas -->
+    <header class="encabezado">
+      <img class="encabezado__destellos" src="img/destellos.png" alt="">
+      <img class="encabezado__cielo flotar-lento" src="img/sol-nubes.png" alt="">
+      <div class="granja">
+        <div class="granja__granero">
+          <img src="img/granero.png" alt="Granero">
+          <img class="granja__banderines" src="img/banderines.png" alt="">
+        </div>
+        <img class="granja__vaquitas" src="img/vaquitas.png" alt="Vaquitas">
+      </div>
+    </header>
+
+    <!-- Reproductor -->
+    <section class="bloque reproductor revelar">
+      <p class="reproductor__titulo">Dale play a nuestra canción</p>
+
+      <div class="onda" id="onda" aria-hidden="true"></div>
+
+      <div class="barra" id="barra">
+        <div class="barra__relleno" id="barraRelleno"></div>
+        <div class="barra__punto" id="barraPunto"></div>
+      </div>
+      <div class="tiempos"><span id="tActual">0:00</span><span id="tTotal">0:00</span></div>
+
+      <div class="controles">
+        <button class="ctrl ctrl--chico" id="btnAtras" aria-label="Retroceder 10 segundos">
+          <svg viewBox="0 0 48 32"><path d="M22 4 4 16l18 12V4Zm22 0L26 16l18 12V4Z"/></svg>
+        </button>
+        <button class="ctrl ctrl--play" id="btnPlay" aria-label="Reproducir">
+          <svg class="ico-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+          <svg class="ico-pausa" viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+        </button>
+        <button class="ctrl ctrl--chico" id="btnAdelante" aria-label="Adelantar 10 segundos">
+          <svg viewBox="0 0 48 32"><path d="M4 4l18 12L4 28V4Zm22 0 18 12-18 12V4Z"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Frase -->
+    <section class="bloque">
+      <p class="frase revelar">“Una nueva personita está por llegar para llenar nuestro mundo de amor y felicidad”.</p>
+    </section>
+
+    <!-- Padres -->
+    <section class="bloque padres revelar">
+      <h1 class="padres__nombre">Marco Ligña</h1>
+      <span class="padres__y">&amp;</span>
+      <h1 class="padres__nombre">Dayana Armas</h1>
+    </section>
+
+    <section class="bloque">
+      <p class="texto-italica revelar">Con mucha alegría queremos invitarte a compartir con nosotros un momento muy especial. La revelación de género de nuestro bebé.</p>
+    </section>
+
+    <!-- Foto tipo polaroid
+         Para poner su foto: guarda la imagen como img/foto.jpg
+         y cambia el bloque <div class="polaroid__vacio">...</div>
+         por: <img src="img/foto.jpg" alt="Nuestra foto">          -->
+    <section class="bloque">
+      <figure class="polaroid revelar revelar--zoom">
+        <div class="polaroid__foto">
+          <div class="polaroid__vacio">
+            <span class="nube"></span>
+            <span class="colina colina--1"></span>
+            <span class="colina colina--2"></span>
+          </div>
+        </div>
+      </figure>
+    </section>
+
+    <!-- Fecha -->
+    <section class="bloque fecha revelar">
+      <div class="fecha__fila">
+        <div class="fecha__lado fecha__lado--izq"><span>Sábado</span></div>
+        <div class="fecha__dia">23</div>
+        <div class="fecha__lado fecha__lado--der"><span>a las 16:00 PM</span></div>
+      </div>
+      <p class="fecha__mes">Enero</p>
+    </section>
+
+    <!-- Cuenta regresiva -->
+    <section class="bloque cuenta">
+      <p class="cuenta__titulo revelar">Solo faltan</p>
+      <div class="letrero revelar revelar--zoom">
+        <img src="img/letrero.png" alt="">
+        <div class="letrero__reloj">
+          <div class="letrero__numeros">
+            <span id="cdDias">00</span>:<span id="cdHoras">00</span>:<span id="cdMin">00</span>:<span id="cdSeg">00</span>
+          </div>
+          <div class="letrero__etiquetas">
+            <span>D</span><span>Horas</span><span>Min</span><span>S</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ubicación
+         El link se configura en js/main.js (UBICACION_URL o COORDENADAS) -->
+    <section class="bloque ubicacion revelar revelar--zoom">
+      <div class="ubicacion__tarjeta">
+        <img src="img/recepcion.png" alt="Recepción: Finca las Marcelas, Barrio campo-libre">
+        <a class="ubicacion__link" id="linkUbicacion" href="#" target="_blank" rel="noopener" aria-label="Ver ubicación en el mapa"></a>
+      </div>
+    </section>
+
+    <!-- Código de vestimenta -->
+    <section class="bloque vestimenta">
+      <img class="tendedero revelar" src="img/tendedero.png" alt="">
+      <h2 class="titulo-seccion revelar">Código de vestimenta</h2>
+      <p class="texto-italica revelar">Si deseas unirte a la temática de este día especial, puedes venir en tonos azul o rosado.</p>
+      <img class="lazos revelar revelar--zoom" src="img/lazos.png" alt="">
+      <p class="texto-italica texto-italica--chico revelar">Pero recuerda: tu presencia es lo más importante para nosotros</p>
+    </section>
+
+    <!-- Cierre -->
+    <section class="cierre">
+      <h2 class="cierre__titulo revelar">¡ Te esperamos !</h2>
+      <img class="cierre__cerca revelar" src="img/cerca.png" alt="">
+    </section>
+  </main>
+
+  <!-- Botón flotante de música -->
+  <button class="musica-flotante" id="musicaFlotante" aria-label="Pausar o reproducir música">
+    <span class="eq"><i></i><i></i><i></i><i></i></span>
+    <svg class="mf-off" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
