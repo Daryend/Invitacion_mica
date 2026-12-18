@@ -7,7 +7,7 @@ const FECHA_EVENTO = "2027-01-23T16:00:00-05:00";
 
 // UBICACIÓN — usa UNA de las dos opciones:
 // 1) Pega aquí el link de Google Maps (ej: "https://maps.app.goo.gl/xxxxxx")
-const UBICACION_URL = "";
+const UBICACION_URL = "https://maps.app.goo.gl/gywTB4Vq7GNjLhXv9?g_st=iw";
 // 2) O escribe las coordenadas (ej: "-0.180653, -78.467834")
 const COORDENADAS = "";
 
